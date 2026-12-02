@@ -1,0 +1,209 @@
+/*
+ * Gruvbox for MarkEdit - Light / Dark
+ * Requires MarkEdit v1.38.0+. Preserves font family, size, and spacing settings.
+ *
+ * Palette and highlighting adapted from cm6-theme-gruvbox-light/dark v0.2.0:
+ * https://github.com/craftzdog/cm6-themes
+ * Original Gruvbox palette: https://github.com/morhetz/gruvbox
+ *
+ * MIT License
+ *
+ * Copyright (C) 2022 by Takuya Matsuyama <hi+github@craftz.dog> and others
+ * Copyright (c) 2025 MarkEdit.app
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in all
+ * copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ * SOFTWARE.
+ */
+
+@media (prefers-color-scheme: light) {
+  .cm-editor {
+    --gruvbox-bg0: #fbf1c7;
+    --gruvbox-bg1: #ebdbb2;
+    --gruvbox-bg3: #bdae93;
+    --gruvbox-fg1: #3c3836;
+    --gruvbox-fg2: #504945;
+    --gruvbox-fg3: #665c54;
+    --gruvbox-fg4: #7c6f64;
+    --gruvbox-red: #9d0006;
+    --gruvbox-green: #79740e;
+    --gruvbox-yellow: #b57614;
+    --gruvbox-blue: #076678;
+    --gruvbox-purple: #8f3f71;
+    --gruvbox-aqua: #427b58;
+    --gruvbox-orange: #af3a03;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .cm-editor {
+    --gruvbox-bg0: #282828;
+    --gruvbox-bg1: #3c3836;
+    --gruvbox-bg3: #665c54;
+    --gruvbox-fg1: #ebdbb2;
+    --gruvbox-fg2: #d5c4a1;
+    --gruvbox-fg3: #bdae93;
+    --gruvbox-fg4: #a89984;
+    --gruvbox-red: #fb4934;
+    --gruvbox-green: #b8bb26;
+    --gruvbox-yellow: #fabd2f;
+    --gruvbox-blue: #83a598;
+    --gruvbox-purple: #d3869b;
+    --gruvbox-aqua: #8ec07c;
+    --gruvbox-orange: #fe8019;
+  }
+}
+
+.cm-editor {
+  --gruvbox-gray: #928374;
+
+  --markedit-editor-color: var(--gruvbox-fg1);
+  --markedit-editor-background-color: var(--gruvbox-bg0);
+  --markedit-caret-color: var(--gruvbox-orange);
+  --markedit-selection-background-color: var(--gruvbox-bg1);
+  --markedit-selection-match-color: var(--gruvbox-fg1);
+  --markedit-selection-match-background-color: var(--gruvbox-bg3);
+  --markedit-search-match-color: var(--gruvbox-yellow);
+  --markedit-search-match-background-color: var(--gruvbox-bg0);
+  --markedit-search-match-outline: 1px solid var(--gruvbox-bg3);
+  --markedit-search-match-selected-color: var(--gruvbox-fg1);
+  --markedit-search-match-selected-background-color: var(--gruvbox-bg3);
+  --markedit-search-match-selected-box-shadow: none;
+  --markedit-bracket-match-color: var(--gruvbox-fg1);
+  --markedit-bracket-match-background-color: var(--gruvbox-bg3);
+  --markedit-bracket-match-outline: 1px solid var(--gruvbox-bg3);
+  --markedit-bracket-match-box-shadow: none;
+  --markedit-gutter-color: var(--gruvbox-fg3);
+  --markedit-gutter-background-color: var(--gruvbox-bg1);
+  --markedit-gutter-active-color: var(--gruvbox-fg1);
+  --markedit-gutter-active-background-color: var(--gruvbox-bg1);
+  --markedit-fold-color: var(--gruvbox-fg4);
+  --markedit-fold-placeholder-background-color: transparent;
+  --markedit-invisibles-color: var(--gruvbox-bg3);
+  --markedit-invisibles-selected-color: var(--gruvbox-fg3);
+  --markedit-line-active-background-color: var(--gruvbox-bg1);
+  --markedit-line-active-box-shadow: none;
+  --markedit-completion-background: var(--gruvbox-bg1);
+  --markedit-completion-border-color: var(--gruvbox-bg3);
+  --markedit-completion-selected-color: var(--gruvbox-fg2);
+  --markedit-completion-selected-background: var(--gruvbox-bg3);
+  --markedit-completion-match-color: var(--gruvbox-green);
+  --markedit-completion-match-text-shadow: none;
+  --markedit-preview-button-color: var(--gruvbox-fg4);
+  --markedit-preview-button-hover-background-color: var(--gruvbox-bg1);
+
+  --markedit-markdown-heading-color: var(--gruvbox-green);
+  --markedit-markdown-heading-text-shadow: none;
+  --markedit-markdown-heading1-font-weight: bold;
+  --markedit-markdown-heading2-font-weight: bold;
+  --markedit-markdown-heading3-font-weight: bold;
+  --markedit-markdown-heading4-font-weight: bold;
+  --markedit-markdown-heading3-color: var(--gruvbox-yellow);
+  --markedit-markdown-heading4-color: var(--gruvbox-yellow);
+  --markedit-markdown-heading5-color: var(--gruvbox-yellow);
+  --markedit-markdown-heading6-color: var(--gruvbox-yellow);
+  --markedit-markdown-quote-color: var(--gruvbox-gray);
+  --markedit-markdown-quote-text-shadow: none;
+  --markedit-markdown-bold-color: var(--gruvbox-orange);
+  --markedit-markdown-bold-text-shadow: none;
+  --markedit-markdown-bold-font-weight: bold;
+  --markedit-markdown-italic-color: var(--gruvbox-green);
+  --markedit-markdown-italic-text-shadow: none;
+  --markedit-markdown-italic-font-style: italic;
+  --markedit-markdown-link-color: var(--gruvbox-fg4);
+  --markedit-markdown-link-text-shadow: none;
+  --markedit-markdown-link-text-underline-position: under;
+  --markedit-markdown-link-destination-color: var(--gruvbox-purple);
+  --markedit-markdown-inline-code-color: var(--gruvbox-orange);
+  --markedit-markdown-inline-code-text-shadow: none;
+  --markedit-markdown-inline-code-background-color: var(--gruvbox-bg1);
+  --markedit-markdown-divider-color: var(--gruvbox-red);
+  --markedit-markdown-divider-text-shadow: none;
+  --markedit-markdown-code-info-color: var(--gruvbox-gray);
+  --markedit-markdown-code-info-text-shadow: none;
+  --markedit-markdown-marker-color: var(--gruvbox-blue);
+  --markedit-markdown-marker-text-shadow: none;
+  --markedit-markdown-quote-marker-color: var(--gruvbox-gray);
+  --markedit-markdown-task-marker-color: var(--gruvbox-green);
+  --markedit-markdown-code-block-background-color: transparent;
+  --markedit-markdown-frontmatter-background-color: transparent;
+  --markedit-markdown-table-background-color: transparent;
+
+  --markedit-syntax-name-color: var(--gruvbox-aqua);
+  --markedit-syntax-name-text-shadow: none;
+  --markedit-syntax-name-definition-color: var(--gruvbox-fg1);
+  --markedit-syntax-literal-color: var(--gruvbox-fg1);
+  --markedit-syntax-literal-text-shadow: none;
+  --markedit-syntax-meta-color: var(--gruvbox-yellow);
+  --markedit-syntax-meta-text-shadow: none;
+  --markedit-syntax-meta-font-style: normal;
+  --markedit-syntax-processing-instruction-color: var(--gruvbox-blue);
+  --markedit-syntax-comment-color: var(--gruvbox-gray);
+  --markedit-syntax-comment-text-shadow: none;
+  --markedit-syntax-comment-font-style: italic;
+  --markedit-syntax-keyword-color: var(--gruvbox-red);
+  --markedit-syntax-keyword-text-shadow: none;
+  --markedit-syntax-keyword-modifier-color: var(--gruvbox-purple);
+  --markedit-syntax-self-color: var(--gruvbox-purple);
+  --markedit-syntax-null-color: var(--gruvbox-red);
+  --markedit-syntax-unit-color: var(--gruvbox-red);
+  --markedit-syntax-operator-color: var(--gruvbox-red);
+  --markedit-syntax-operator-text-shadow: none;
+  --markedit-syntax-punctuation-color: var(--gruvbox-fg1);
+  --markedit-syntax-punctuation-text-shadow: none;
+  --markedit-syntax-separator-color: var(--gruvbox-fg1);
+  --markedit-syntax-bracket-curly-color: var(--gruvbox-fg1);
+  --markedit-syntax-bracket-square-color: var(--gruvbox-orange);
+  --markedit-syntax-bracket-angle-color: var(--gruvbox-blue);
+  --markedit-syntax-string-color: var(--gruvbox-fg1);
+  --markedit-syntax-string-special-color: var(--gruvbox-purple);
+  --markedit-syntax-character-color: var(--gruvbox-aqua);
+  --markedit-syntax-regular-expression-color: var(--gruvbox-aqua);
+  --markedit-syntax-escape-color: var(--gruvbox-purple);
+  --markedit-syntax-url-color: var(--gruvbox-purple);
+  --markedit-syntax-atom-color: var(--gruvbox-purple);
+  --markedit-syntax-boolean-color: var(--gruvbox-purple);
+  --markedit-syntax-number-color: var(--gruvbox-purple);
+  --markedit-syntax-variable-color: var(--gruvbox-blue);
+  --markedit-syntax-variable-definition-color: var(--gruvbox-blue);
+  --markedit-syntax-property-color: var(--gruvbox-aqua);
+  --markedit-syntax-property-definition-color: var(--gruvbox-aqua);
+  --markedit-syntax-function-color: var(--gruvbox-green);
+  --markedit-syntax-function-property-color: var(--gruvbox-aqua);
+  --markedit-syntax-type-color: var(--gruvbox-yellow);
+  --markedit-syntax-type-definition-color: var(--gruvbox-yellow);
+  --markedit-syntax-class-color: var(--gruvbox-yellow);
+  --markedit-syntax-namespace-color: var(--gruvbox-purple);
+  --markedit-syntax-attribute-color: var(--gruvbox-aqua);
+  --markedit-syntax-annotation-color: var(--gruvbox-purple);
+  --markedit-syntax-tag-color: var(--gruvbox-aqua);
+  --markedit-syntax-label-color: var(--gruvbox-fg1);
+  --markedit-syntax-constant-color: var(--gruvbox-purple);
+  --markedit-syntax-macro-color: var(--gruvbox-aqua);
+  --markedit-syntax-variable-special-color: var(--gruvbox-purple);
+  --markedit-syntax-inserted-color: var(--gruvbox-blue);
+  --markedit-syntax-inserted-background-color: transparent;
+  --markedit-syntax-inserted-text-shadow: none;
+  --markedit-syntax-deleted-color: var(--gruvbox-aqua);
+  --markedit-syntax-deleted-background-color: transparent;
+  --markedit-syntax-deleted-text-shadow: none;
+  --markedit-syntax-changed-color: var(--gruvbox-purple);
+  --markedit-syntax-changed-text-shadow: none;
+  --markedit-syntax-invalid-color: var(--gruvbox-orange);
+  --markedit-syntax-invalid-border-bottom: 1px dotted var(--gruvbox-red);
+  --markedit-syntax-invalid-text-shadow: none;
+}

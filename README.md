@@ -1,20 +1,25 @@
 # MarkEdit-theme-gruvbox
 
-[Gruvbox](https://github.com/morhetz/gruvbox) theme for [MarkEdit](https://github.com/MarkEdit-app/MarkEdit), built on top of [MarkEdit-theming](https://github.com/MarkEdit-app/MarkEdit-theming).
+[Gruvbox](https://github.com/morhetz/gruvbox) Light and Dark for [MarkEdit](https://github.com/MarkEdit-app/MarkEdit).
+
+- [CSS theme](dist/markedit-theme-gruvbox.css) for **MarkEdit v1.38.0+**, following the editor window's appearance and preserving font family, size, and spacing settings.
+- [Legacy JavaScript theme](dist/markedit-theme-gruvbox.js), retained for compatibility with older builds and using [MarkEdit-theming](https://github.com/MarkEdit-app/MarkEdit-theming).
 
 <img width="344" title="Gruvbox Light" src="https://github.com/user-attachments/assets/a71bf7e7-dfc6-4523-a4d4-789204233eb7" /> <img width="344" title="Gruvbox Dark" src="https://github.com/user-attachments/assets/5943a526-9391-49f6-8e68-c75ba49f7210" />
 
-To customize colors, see [Customization](https://github.com/MarkEdit-app/MarkEdit-theming/wiki#customization) for details.
+For CSS customization, see MarkEdit's [Theming guide](https://github.com/MarkEdit-app/MarkEdit/wiki/Theming). Keep personal overrides in `editor.css` instead of modifying the installed theme.
 
 ## Installation
 
-Install this extension from the [MarkEdit Extension Registry](https://markedit-app.github.io/extensions/#markedit-theme-gruvbox).
+Install from the [MarkEdit Extension Registry](https://markedit-app.github.io/extensions/#markedit-theme-gruvbox).
 
-You can also run `yarn install && yarn build` to build and deploy the script.
+Fresh CSS installations and switching between CSS themes do not require restarting. After a JavaScript-to-CSS migration, restart MarkEdit and choose Gruvbox under **Settings > Editor**. Legacy theme choices and settings are not transferred automatically.
 
 ## Settings
 
-In [settings.json](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#advanced-settings), you can define a settings node named `extension.markeditThemeGruvbox` to configure this extension, default settings are:
+The CSS theme uses MarkEdit's Light Theme and Dark Theme settings.
+
+The following configuration applies **only to the legacy JavaScript build**. In [settings.json](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#advanced-settings), its defaults are:
 
 ```json
 {
@@ -25,3 +30,15 @@ In [settings.json](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#a
 ```
 
 - `enabledMode`: Enabled color scheme (`both`, `light`, `dark`, or `none` to disable).
+
+For legacy color overrides, see the [MarkEdit-theming customization guide](https://github.com/MarkEdit-app/MarkEdit-theming/wiki#customization).
+
+## Development
+
+The [CSS stylesheet](dist/markedit-theme-gruvbox.css) is authored directly and needs no build step.
+
+`yarn install && yarn build` rebuilds and deploys the **legacy JavaScript** to MarkEdit's scripts folder. It preserves the CSS file in `dist`.
+
+## Credits
+
+The palettes and syntax colors are adapted from [cm6-themes](https://github.com/craftzdog/cm6-themes), using `cm6-theme-gruvbox-light` and `cm6-theme-gruvbox-dark` v0.2.0. The CSS retains this port's orange inline-code accent. Attribution and the MIT license are included in the stylesheet.
