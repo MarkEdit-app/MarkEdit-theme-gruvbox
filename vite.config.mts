@@ -1,7 +1,9 @@
 import { defineConfig } from 'vite';
 import { defaultViteConfig } from 'markedit-vite';
 
-const config = defaultViteConfig();
+const config = defaultViteConfig({
+  copyDistFile: false,
+});
 
 export default defineConfig({
   ...config,

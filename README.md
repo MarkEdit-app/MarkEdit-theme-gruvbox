@@ -37,7 +37,7 @@ For legacy color overrides, see the [MarkEdit-theming customization guide](https
 
 The [CSS stylesheet](dist/markedit-theme-gruvbox.css) is authored directly and needs no build step.
 
-`yarn install && yarn build` rebuilds and deploys the **legacy JavaScript** to MarkEdit's scripts folder. It preserves the CSS file in `dist`.
+`yarn install && yarn build` rebuilds the **legacy JavaScript** locally in `dist`, preserving the CSS file. It does not install or copy either build into MarkEdit.
 
 ## Credits
 
