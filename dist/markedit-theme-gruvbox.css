@@ -34,6 +34,7 @@
   .cm-editor {
     --gruvbox-bg0: #fbf1c7;
     --gruvbox-bg1: #ebdbb2;
+    --gruvbox-inline-code-background: rgba(144, 94, 59, 0.2);
     --gruvbox-bg3: #bdae93;
     --gruvbox-fg1: #3c3836;
     --gruvbox-fg2: #504945;
@@ -53,6 +54,7 @@
   .cm-editor {
     --gruvbox-bg0: #282828;
     --gruvbox-bg1: #3c3836;
+    --gruvbox-inline-code-background: rgba(173, 147, 133, 0.2);
     --gruvbox-bg3: #665c54;
     --gruvbox-fg1: #ebdbb2;
     --gruvbox-fg2: #d5c4a1;
@@ -130,7 +132,7 @@
   --markedit-markdown-link-destination-color: var(--gruvbox-purple);
   --markedit-markdown-inline-code-color: var(--gruvbox-orange);
   --markedit-markdown-inline-code-text-shadow: none;
-  --markedit-markdown-inline-code-background-color: var(--gruvbox-bg1);
+  --markedit-markdown-inline-code-background-color: var(--gruvbox-inline-code-background);
   --markedit-markdown-divider-color: var(--gruvbox-red);
   --markedit-markdown-divider-text-shadow: none;
   --markedit-markdown-code-info-color: var(--gruvbox-gray);
